@@ -422,7 +422,25 @@
                 @endforeach
             </div>
         @endif
+{{-- BANTUAN DAN PENGADUAN --}}
+<div class="bg-white rounded-3 p-4 mb-4">
 
+    <h6 class="fw-bold" style="color: #1b4332;">
+        <i class="bi bi-headset me-2"></i>
+        Bantuan & Pengaduan
+    </h6>
+
+    <p class="text-secondary small mb-2">
+        Jika mengalami kendala dalam pemesanan,
+        pembayaran, atau penyewaan, silakan hubungi
+        admin Mari Camp melalui WhatsApp.
+    </p>
+
+    <p class="fw-semibold mb-0" style="color: #1b4332;">
+        WhatsApp: 0838-0068-0027
+    </p>
+
+</div>
         {{-- RIWAYAT PEMESANAN --}}
         <div class="history-card">
 
